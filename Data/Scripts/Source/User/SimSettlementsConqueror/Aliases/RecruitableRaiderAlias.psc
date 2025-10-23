@@ -1,0 +1,7 @@
+Scriptname SimSettlementsConqueror:Aliases:RecruitableRaiderAlias extends ReferenceAlias
+
+SimSettlementsConqueror:RecruitableRaidersManager Property RecruitableRaidersManager Auto Const Mandatory
+
+Event OnLoad()
+	RecruitableRaidersManager.ConfigureRecruitable(GetActorReference())	
+EndEvent

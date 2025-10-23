@@ -1,0 +1,44 @@
+;BEGIN FRAGMENT CODE - Do not edit anything between this and the end comment
+Scriptname SimSettlementsConqueror:Fragments:Terminals:TERM_kgSIM_SettingsHolotape_Conqueror Extends Terminal Hidden Const
+
+;END FRAGMENT CODE - Do not edit anything between this and the begin comment
+
+GlobalVariable Property Settings_AutoApplyFactionSkins Auto Const
+
+GlobalVariable Property Settings_AutoApplyFactionDecorations Auto Const
+
+GlobalVariable Property Settings_ControlVassalSettlements Auto Const Mandatory
+
+SimSettlements:CityPlanManager Property CityPlanManager Auto Const Mandatory
+
+GlobalVariable Property Settings_AllowExecuteEssentials Auto Const Mandatory
+
+GlobalVariable Property Settings_LevelUpEffects Auto Const Mandatory
+
+GlobalVariable Property Settings_ArmoryEquipment Auto Const Mandatory
+
+GlobalVariable Property Settings_ArmoryWeapons Auto Const Mandatory
+
+GlobalVariable Property Settings_ArmoryOutfits Auto Const
+
+GlobalVariable Property Settings_UseRankAttackerMenu Auto Const Mandatory
+
+GlobalVariable Property Settings_SoldiersFollowPlayerUntilEnteringCombat Auto Const Mandatory
+
+GlobalVariable Property Settings_VassalsCanUpgrade Auto Const Mandatory
+
+GlobalVariable Property kgConq_Settings_AutoAssignGuardsToVassals Auto Const Mandatory
+
+GlobalVariable Property kgSIM_Settings_AssignmentLimits_CitizensInVassals Auto Const Mandatory
+
+GlobalVariable Property kgSIM_Settings_AssignmentLimits_FactionSoldiersINVassals Auto Const Mandatory
+
+GlobalVariable Property kgConq_Settings_SoldierNeedsRequirement Auto Const Mandatory
+
+GlobalVariable Property kgConq_Settings_AutoChangeRoles Auto Const Mandatory
+
+GlobalVariable Property kgConq_Settings_PreventAttacksOnOutposts Auto Const Mandatory
+
+GlobalVariable Property kgConq_Settings_PreventAttacksOnVassals Auto Const Mandatory
+
+GlobalVariable Property kgConq_Settings_PreventHostileTakeover Auto Const Mandatory

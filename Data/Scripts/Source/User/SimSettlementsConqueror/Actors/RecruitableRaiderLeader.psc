@@ -1,0 +1,7 @@
+Scriptname SimSettlementsConqueror:Actors:RecruitableRaiderLeader extends WorkshopNPCScript Conditional
+
+SimSettlementsConqueror:RecruitableRaidersManager Property RecruitableRaidersManager Auto Const Mandatory
+
+Event OnLoad()
+	RecruitableRaidersManager.ConfigureRecruitable(Self)	
+EndEvent
